@@ -1,0 +1,11 @@
+﻿  Main.cpp
+C:\Users\e_rin\OneDrive\바탕 화면\mswhook (2)\mswhook\Main.cpp(75,11): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+  C:\Users\e_rin\OneDrive\바탕 화면\mswhook (2)\mswhook\Main.cpp(75,11):
+  서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+C:\Users\e_rin\OneDrive\바탕 화면\mswhook (2)\mswhook\Main.cpp(76,11): warning C4477: 'printf' : 서식 문자열 '%d'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'size_t'입니다.
+  C:\Users\e_rin\OneDrive\바탕 화면\mswhook (2)\mswhook\Main.cpp(76,11):
+  서식 문자열에서 '%zd'을(를) 사용하는 것이 좋습니다.
+  
+C:\Users\e_rin\OneDrive\바탕 화면\mswhook (2)\mswhook\Main.cpp(95,1): warning C4326: 'main'의 반환 형식이 'int'이어야 하는데 'void'입니다.
+C:\Users\e_rin\OneDrive\바탕 화면\mswhook (2)\mswhook\Main.cpp(148,23): warning C4244: 'return': 'LRESULT'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
